@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World SIGMETs - Aviation Hazard Warnings and Aircraft Reports</title>
+    <style>
+        @font-face { font-family: "B612 Mono"; src: url("fonts/B612Mono-Regular.ttf") format("truetype"); font-weight: 400; }
+        @font-face { font-family: "B612 Mono"; src: url("fonts/B612Mono-Bold.ttf") format("truetype"); font-weight: 700; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #121417;
+            color: #F0F2F5;
+            font-family: "B612 Mono", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 15px;
+            line-height: 1.6;
+            padding: 48px 20px;
+            min-height: 100vh;
+        }
+        main { max-width: 720px; margin: 0 auto; }
+        header { text-align: center; padding-bottom: 28px; }
+        .icon { width: 112px; height: 112px; border-radius: 25px; border: 1px solid #3A4048; }
+        h1 { font-size: 30px; font-weight: 700; padding-top: 18px; }
+        .tagline { color: #9EA6AD; font-size: 14px; padding-top: 4px; }
+        .hazards { padding-top: 14px; font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+        .hazards span { margin: 0 8px; }
+        h2 {
+            color: #9EA6AD; font-size: 13px; font-weight: 700; letter-spacing: 1px;
+            text-transform: uppercase; padding: 28px 0 8px 0;
+            display: flex; align-items: center; gap: 10px;
+        }
+        h2::after { content: ""; flex: 1; height: 1px; background: #3A4048; }
+        p, li { color: #F0F2F5; padding: 4px 0; }
+        ul { list-style: none; }
+        ul li { padding-left: 22px; position: relative; }
+        ul li::before { content: ""; width: 9px; height: 9px; background: #59E673; position: absolute; left: 2px; top: 12px; }
+        a { color: #59E673; }
+        .card { background: #1C2026; border: 1px solid #3A4048; border-radius: 14px; padding: 8px 24px 20px 24px; margin-top: 20px; }
+        .caution { color: #FFC226; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; font-size: 13px; padding-top: 16px; }
+        .links { text-align: center; padding-top: 32px; font-size: 14px; }
+        .links a { margin: 0 14px; text-decoration: none; }
+        .links a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+<main>
+
+<header>
+    <img class="icon" src="icon.png" alt="World SIGMETs app icon, a white airliner skirting a red thunderstorm warning area on a dark glass-cockpit background">
+    <h1>World SIGMETs</h1>
+    <div class="tagline">Every SIGMET on the planet, for iPhone and iPad</div>
+    <div class="hazards">
+        <span style="color: #FF6B5E">TS</span>
+        <span style="color: #FFC226">TURB</span>
+        <span style="color: #4DD9F2">ICE</span>
+        <span style="color: #FF66FF">VA</span>
+    </div>
+</header>
+
+<div class="card">
+<p>World SIGMETs shows every SIGMET in force on the planet, the official warnings of thunderstorms, turbulence, icing, volcanic ash and mountain wave that weather offices issue to aircraft, each drawn as its warning area on a live map with its levels, movement and expiry. Beside them, what aircraft themselves are reporting at altitude: turbulence, icing, wind and temperature.</p>
+
+<h2>Features</h2>
+<ul>
+    <li>Every international and US SIGMET drawn as its warning area, solid where observed and dashed where forecast, in one colour per hazard after flight-deck conventions</li>
+    <li>US G-AIRMET advisories and freezing-level contours as a layer of their own</li>
+    <li>AIREPs and PIREPs from aircraft in flight, with turbulence and icing reports marked in their hazard&#8217;s colour</li>
+    <li>Wind barbs from every aircraft report as you zoom in, so the jet stream shows as rows of westerlies at cruise height</li>
+    <li>Each SIGMET decoded: observed or forecast, valid times in UTC and local time, flight levels or feet, movement, intensity change, the volcano on an ash warning, and the raw bulletin</li>
+    <li>The countries every warning touches, and each country&#8217;s page with its outline, the SIGMETs over it and the reports inside it</li>
+    <li>Every SIGMET grouped by hazard, with the time each has left, and new SIGMETs marked for their first half hour</li>
+    <li>Filters by flight level, from the surface to FL600, and by hazard</li>
+    <li>Optional alerts for a new SIGMET over a watched country, a watched hazard anywhere, or volcanic ash anywhere</li>
+    <li>Widgets that follow one country each, with the count, the worst hazard, and a list of its SIGMETs on the medium size</li>
+    <li>Share any SIGMET as a card with its area, decode and bulletin</li>
+    <li>Set in B612, the typeface made for Airbus cockpit displays, with the last fetch kept for offline use</li>
+    <li>No account, no ads, no subscription and no tracking</li>
+</ul>
+
+<h2>Data Source</h2>
+<p>All weather comes from <a href="https://aviationweather.gov" target="_blank" rel="noopener">AviationWeather.gov</a>, NOAA&#8217;s Aviation Weather Center, as US government public domain data. World SIGMETs is not affiliated with or endorsed by NOAA or the National Weather Service. Country borders are made with <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a>.</p>
+<p class="caution">Not for flight planning</p>
+<p>World SIGMETs is for aviation enthusiasts, radio listeners and weather watchers. Always take an official briefing before you fly.</p>
+
+<h2>Support</h2>
+<p>Have a question, a problem, or an idea? Reach us here:</p>
+<ul>
+    <li><a href="https://github.com/FractalDoctor/WorldSIGMETs/issues/new?labels=question" target="_blank" rel="noopener">Ask a question</a>, help with using World SIGMETs</li>
+    <li><a href="https://github.com/FractalDoctor/WorldSIGMETs/issues/new?labels=bug" target="_blank" rel="noopener">Report a bug</a>, something isn&#8217;t working</li>
+    <li><a href="https://github.com/FractalDoctor/WorldSIGMETs/issues/new?labels=enhancement" target="_blank" rel="noopener">Request a feature</a>, suggest an improvement</li>
+</ul>
+<p>You can also browse <a href="https://github.com/FractalDoctor/WorldSIGMETs/issues" target="_blank" rel="noopener">existing issues</a> to see whether your question has been answered.</p>
+</div>
+
+<div class="links">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="https://github.com/FractalDoctor/WorldSIGMETs/issues">Support &amp; Issues</a>
+</div>
+
+</main>
+</body>
+</html>
